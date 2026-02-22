@@ -1,0 +1,10 @@
+49014 | Filiz Yılmaz | filiz.yılmaz44@tunahanersan.com | Dept:80
+70226 | Ali Kaya | ali.kaya44@tunahanersan.com | Dept:80
+65755 | Ayşe Demir | ayşe.demir44@tunahanersan.com | Dept:56
+90052 | Filiz Yılmaz | filiz.yılmaz44@tunahanersan.com | Dept:61
+72661 | Ali Kaya | ali.kaya44@tunahanersan.com | Dept:61
+71961 | Ayşe Demir | ayşe.demir44@tunahanersan.com | Dept:42
+40983 | tunahan sarıkaya | tunahan.sarıkaya44@tunahanersan.com | Dept:13
+74737 | aybars şalvarcı | aybars.şalvarcı44@tunahanersan.com | DeptID:72 | PosID:597
+65535 | büşra özcan | büşra.özcan44@tunahanersan.com | DeptID:48 | PosID:274
+29514 | tunahan sarıkaya | tunahan.sarıkaya44@tunahanersan.com | DeptID:10 | PosID:967

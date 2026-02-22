@@ -1,0 +1,1 @@
+Bu çalışmamız basit personel takip sistemi olarak Geçmektedir .Terminalde çalışır İlerki geliştirme arayüz ile sonlanacaktır
